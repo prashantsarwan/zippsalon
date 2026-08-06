@@ -1,0 +1,594 @@
+.hero {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 70px 8% 80px;
+  background:
+    radial-gradient(
+      circle at 15% 30%,
+      rgba(34, 139, 230, 0.14),
+      transparent 34%
+    ),
+    radial-gradient(
+      circle at 85% 75%,
+      rgba(255, 126, 95, 0.12),
+      transparent 32%
+    ),
+    #090d16;
+}
+
+/* Background glow */
+
+.heroGlow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  pointer-events: none;
+}
+
+.heroGlowBlue {
+  width: 420px;
+  height: 420px;
+  background: rgba(34, 156, 255, 0.08);
+  left: -170px;
+  top: 80px;
+}
+
+.heroGlowOrange {
+  width: 400px;
+  height: 400px;
+  background: rgba(255, 128, 95, 0.08);
+  right: -120px;
+  bottom: -100px;
+}
+
+/* Main container */
+
+.heroContent {
+  width: 100%;
+  max-width: 1450px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  align-items: center;
+  gap: 90px;
+
+  position: relative;
+  z-index: 2;
+}
+
+/* LEFT */
+
+.heroLeft {
+  max-width: 720px;
+}
+
+.heroTag {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 30px;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+
+  color: #87aee0;
+}
+
+.tagDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+
+  background: #3ea6ff;
+
+  box-shadow:
+    0 0 0 6px rgba(62, 166, 255, 0.1),
+    0 0 18px rgba(62, 166, 255, 0.6);
+}
+
+/* Heading */
+
+.heroTitle {
+  font-size: clamp(55px, 6vw, 92px);
+  line-height: 0.97;
+  letter-spacing: -4px;
+
+  font-weight: 800;
+
+  color: #f3f7ff;
+
+  margin-bottom: 30px;
+}
+
+.gradientText {
+  background: linear-gradient(
+    90deg,
+    #2fa8ff,
+    #79bce8 45%,
+    #ff9877
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Description */
+
+.heroDescription {
+  max-width: 610px;
+
+  color: #aebbd1;
+
+  font-size: 19px;
+  line-height: 1.8;
+
+  margin-bottom: 36px;
+}
+
+/* Buttons */
+
+.heroActions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  margin-bottom: 45px;
+}
+
+.primaryHeroBtn,
+.secondaryHeroBtn {
+  text-decoration: none;
+
+  padding: 15px 26px;
+
+  border-radius: 30px;
+
+  font-weight: 600;
+  font-size: 15px;
+
+  transition: 0.3s ease;
+}
+
+.primaryHeroBtn {
+  background: linear-gradient(
+    90deg,
+    #3ea6ff,
+    #76b9e4,
+    #ff9877
+  );
+
+  color: #07101b;
+
+  box-shadow: 0 12px 40px rgba(62, 166, 255, 0.15);
+}
+
+.primaryHeroBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 45px rgba(62, 166, 255, 0.25);
+}
+
+.secondaryHeroBtn {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+
+  color: #dce7f7;
+
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.secondaryHeroBtn:hover {
+  border-color: rgba(62, 166, 255, 0.5);
+  transform: translateY(-3px);
+}
+
+/* Mini Stats */
+
+.heroStats {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.heroStats div:not(.statDivider) {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.heroStats strong {
+  color: #edf5ff;
+  font-size: 15px;
+}
+
+.heroStats span {
+  color: #7788a4;
+  font-size: 12px;
+}
+
+.statDivider {
+  width: 1px;
+  height: 32px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* RIGHT SIDE */
+
+.heroRight {
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+}
+
+/* Waitlist Card */
+
+.waitlistCard {
+  width: 100%;
+  max-width: 560px;
+
+  padding: 46px;
+
+  border-radius: 28px;
+
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(
+    145deg,
+    rgba(18, 26, 40, 0.95),
+    rgba(14, 18, 29, 0.92)
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.11);
+
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.waitlistCard::before {
+  content: "";
+
+  position: absolute;
+
+  width: 280px;
+  height: 280px;
+
+  border-radius: 50%;
+
+  right: -130px;
+  bottom: -160px;
+
+  background: rgba(255, 132, 100, 0.12);
+
+  filter: blur(50px);
+}
+
+/* Card text */
+
+.cardTop {
+  position: relative;
+  z-index: 2;
+}
+
+.cardBadge {
+  display: inline-block;
+
+  color: #74bfff;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 3px;
+
+  margin-bottom: 20px;
+}
+
+.cardTop h2 {
+  font-size: 39px;
+  line-height: 1.15;
+
+  letter-spacing: -1px;
+
+  margin-bottom: 17px;
+
+  color: #f4f7fc;
+}
+
+.cardTop p {
+  color: #899ab4;
+
+  line-height: 1.7;
+
+  font-size: 15px;
+
+  margin-bottom: 30px;
+}
+
+/* Selector */
+
+.bookingSelector {
+  padding: 5px;
+
+  display: flex;
+
+  border-radius: 30px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  margin-bottom: 22px;
+
+  position: relative;
+  z-index: 2;
+}
+
+.bookingSelector button {
+  flex: 1;
+
+  padding: 13px 15px;
+
+  border: none;
+
+  border-radius: 25px;
+
+  background: transparent;
+
+  color: #8292aa;
+
+  font-size: 14px;
+
+  cursor: pointer;
+}
+
+.bookingSelector .selectorActive {
+  background: #eef5ff;
+  color: #09111d;
+
+  font-weight: 600;
+}
+
+/* Form */
+
+.waitlistForm {
+  display: flex;
+  gap: 12px;
+
+  position: relative;
+  z-index: 2;
+}
+
+.waitlistForm input {
+  flex: 1;
+
+  min-width: 0;
+
+  padding: 17px 19px;
+
+  border-radius: 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  outline: none;
+
+  background: rgba(255, 255, 255, 0.035);
+
+  color: white;
+
+  font-size: 15px;
+}
+
+.waitlistForm input:focus {
+  border-color: rgba(62, 166, 255, 0.65);
+}
+
+.waitlistForm input::placeholder {
+  color: #687994;
+}
+
+.waitlistForm button {
+  border: none;
+
+  padding: 0 24px;
+
+  border-radius: 14px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  color: #07101b;
+
+  background: linear-gradient(
+    90deg,
+    #3ea6ff,
+    #ff9877
+  );
+
+  transition: 0.3s;
+}
+
+.waitlistForm button:hover {
+  transform: translateY(-2px);
+}
+
+.privacyText {
+  position: relative;
+  z-index: 2;
+
+  margin-top: 16px;
+
+  color: #667894;
+
+  font-size: 12px;
+
+  text-align: center;
+}
+
+@media (max-width:650px) {
+
+  .hero {
+
+    min-height: auto;
+
+    padding:
+      110px 20px
+      60px;
+
+  }
+
+
+  .heroContent {
+
+    gap:45px;
+
+  }
+
+
+  .heroTag {
+
+    font-size:10px;
+
+    letter-spacing:2px;
+
+    margin-bottom:22px;
+
+  }
+
+
+  .heroTitle {
+
+    font-size:42px;
+
+    line-height:1.05;
+
+    letter-spacing:-1.5px;
+
+    margin-bottom:22px;
+
+  }
+
+
+  .heroDescription {
+
+    font-size:16px;
+
+    line-height:1.6;
+
+    margin-bottom:30px;
+
+  }
+
+
+  .heroActions {
+
+    flex-direction:column;
+
+    gap:14px;
+
+    margin-bottom:35px;
+
+  }
+
+
+  .primaryHeroBtn,
+  .secondaryHeroBtn {
+
+    width:100%;
+
+    text-align:center;
+
+    padding:14px 20px;
+
+  }
+
+
+  /* Stats */
+
+  .heroStats {
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:18px;
+
+  }
+
+
+  .statDivider {
+
+    display:none;
+
+  }
+
+
+
+  /* Card */
+
+  .waitlistCard {
+
+    padding:25px 18px;
+
+    border-radius:22px;
+
+  }
+
+
+  .cardTop h2 {
+
+    font-size:28px;
+
+  }
+
+
+  .cardTop p {
+
+    font-size:14px;
+
+  }
+
+
+
+  .bookingSelector {
+
+    flex-direction:column;
+
+    border-radius:18px;
+
+  }
+
+
+  .bookingSelector button {
+
+    padding:12px;
+
+  }
+
+
+
+  .waitlistForm {
+
+    flex-direction:column;
+
+  }
+
+
+  .waitlistForm button {
+
+    height:52px;
+
+  }
+
+   .heroRight {
+
+    width:100%; 
+    overflow:hidden;
+  }
+
+
+}

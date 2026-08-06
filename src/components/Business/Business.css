@@ -1,0 +1,68 @@
+.business{
+    max-width:1400px;
+    margin:auto;
+    padding:120px 40px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.businessTag{
+    color:#69b6ff;
+    letter-spacing:4px;
+    font-size:.8rem;
+    text-transform:uppercase;
+}
+
+.businessLeft h2{
+    margin:18px 0;
+    font-size:4rem;
+    line-height:1.05;
+    font-weight:900;
+}
+
+.businessLeft p{
+    color:#9ca8c7;
+    line-height:1.8;
+    max-width:500px;
+}
+
+.businessBtn{
+    margin-top:35px;
+    padding:15px 34px;
+    border:none;
+    border-radius:999px;
+    cursor:pointer;
+    color:#fff;
+    font-weight:700;
+    background:linear-gradient(90deg,#4aa8ff,#ff9a7d);
+}
+
+.businessRight{
+    display:grid;
+    gap:20px;
+}
+
+.businessCard{
+    background:#111827;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:22px;
+    padding:30px;
+    transition:.35s;
+}
+
+.businessCard:hover{
+    transform:translateY(-6px);
+    border-color:#4aa8ff;
+}
+
+.businessCard h3{
+    margin-bottom:12px;
+    font-size:1.5rem;
+}
+
+.businessCard p{
+    color:#9ca8c7;
+    line-height:1.8;
+}
